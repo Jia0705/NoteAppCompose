@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "855729590604",
+    "project_id": "noteappcompose-776b3",
+    "storage_bucket": "noteappcompose-776b3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:855729590604:android:bc6713d3ccfefc725b7fe9",
+        "android_client_info": {
+          "package_name": "com.team.noteappcompose"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "855729590604-pkttklo5jhdfumg9gr56m3497be3fqol.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.team.noteappcompose",
+            "certificate_hash": "ccd57dff20cb2ac306146bbe23360939bdfca9f5"
+          }
+        },
+        {
+          "client_id": "855729590604-nors99maabu5dnllvopn681tu3ai4go0.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDgNWkZe-q2c3yvwqp2YNIv69vcJ5FpL-0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "855729590604-nors99maabu5dnllvopn681tu3ai4go0.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
